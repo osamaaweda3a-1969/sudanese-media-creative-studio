@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-label="Sudanese Media Creative Studio 3D Prism Emblem">
+  <defs>
+    <linearGradient id="ribbonTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#69E2FF"/>
+      <stop offset="48%" stop-color="#28B8F1"/>
+      <stop offset="100%" stop-color="#1E5CD9"/>
+    </linearGradient>
+    <linearGradient id="ribbonLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#28B8F1"/>
+      <stop offset="55%" stop-color="#2750C8"/>
+      <stop offset="100%" stop-color="#4A3DB8"/>
+    </linearGradient>
+    <linearGradient id="ribbonBottom" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3E35A8"/>
+      <stop offset="50%" stop-color="#2268DE"/>
+      <stop offset="100%" stop-color="#53D9FF"/>
+    </linearGradient>
+    <linearGradient id="platMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#D4DAE3"/>
+      <stop offset="100%" stop-color="#96A1B5"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECD18B"/>
+      <stop offset="55%" stop-color="#C5A15A"/>
+      <stop offset="100%" stop-color="#8F6E2E"/>
+    </linearGradient>
+    <filter id="ribbonShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#040818" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Inner Midnight Chamber -->
+  <polygon points="33,28 97,64 33,100" fill="#080D24"/>
+
+  <!-- 3D Interlocking Kinetic Triangular Prism Ribbons (Original Folded Geometry) -->
+  <!-- 1. Bottom Ribbon (wraps under left, rises to apex) -->
+  <path d="M24 98 L95 58 C100 55 106 58.6 106 64.4 C106 67.3 104.4 70 101.8 71.5 L34.5 110.5 C29.5 113.4 23.2 109.8 23.2 104 Z" fill="url(#ribbonBottom)" filter="url(#ribbonShadow)"/>
+
+  <!-- 2. Left Vertical 3D Beam (overlaps bottom corner cleanly, tucks under top) -->
+  <path d="M18 24.5 C18 18.6 24.4 15 29.5 17.9 L35 21.1 V103 C35 107.4 31.4 111 27 111 C22 111 18 107 18 102 Z" fill="url(#ribbonLeft)" filter="url(#ribbonShadow)"/>
+
+  <!-- 3. Top Kinetic Ribbon (sweeps cleanly over left corner to the apex) -->
+  <path d="M22.5 19.8 C25.2 15.8 30.6 14.5 34.8 16.9 L105.5 57.5 C110.5 60.4 110.5 67.6 105.5 70.5 L94.5 76.8 L94.5 64 L32.2 28.4 C27.4 25.7 21 22.1 22.5 19.8 Z" fill="url(#ribbonTop)" filter="url(#ribbonShadow)"/>
+
+  <!-- Precision Accent Gold Chamfer along Apex Edge -->
+  <path d="M97 53.5 L107.6 59.6 C111 61.6 111 66.4 107.6 68.4 L97 74.5 L97 68.2 L102.8 64 L97 59.8 Z" fill="url(#goldAccent)"/>
+
+  <!-- Compact, Perfectly Contained Interlocking S + M Monogram inside Inner Triangle -->
+  <g transform="translate(36.5, 49.5)">
+    <!-- Kinetic S (Electric Blue -> Cyan) -->
+    <path d="M16.2 4.2 H8.6 C6.4 4.2 5 5.4 5 7.2 C5 8.9 6.3 10.1 8.5 10.5 L12.7 11.4 C15.4 12 17.2 13.7 17.2 16.3 C17.2 19.4 14.7 21.8 11.1 21.8 H3.8 V18.4 H11 C12.6 18.4 13.6 17.5 13.6 16.3 C13.6 15.1 12.7 14.3 11 13.9 L7 13.1 C4 12.5 2 10.4 2 7.5 C2 3.9 4.8 1.2 8.8 1.2 H16.2 Z" fill="url(#ribbonTop)"/>
+    <!-- Architectural M (Platinum Silver) -->
+    <path d="M20.2 21.8 V1.4 H24 L29.4 11.4 L34.8 1.4 H38.6 V21.8 H34.9 V8.6 L30.6 16.4 H28.2 L23.9 8.6 V21.8 Z" fill="url(#platMetal)"/>
+    <!-- Subtle Accent Gold Diamond Core under M -->
+    <polygon points="29.4,18.2 31.8,20.6 29.4,23 27,20.6" fill="url(#goldAccent)"/>
+  </g>
+</svg>
